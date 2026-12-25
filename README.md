@@ -92,7 +92,7 @@ $ docker run -p 49160:3000 <imageName>
 ## Assignment
 
 - [x] Connect to an Ethereum node (hosted by Infura) using web3js on the Kovan testnet. Reference. 
-- [x] You can use this blockchain testnet API endpoint on Infura: kovan.infura.io/v3/6c6f87a10e12438f8fbb7fc7c762b37c
+- [x] You can use this blockchain testnet API endpoint on Infura: kovan.infura.io/v3/<your-infura-project-id>
 - [x] Index the data in a database of your choice that will serve as the datastore for the API requests. Most important fields in a transaction for the purpose of this assignment will be from, to, blockNumber and transactionHash.
 - [x] We would like you to index at least 10,000 recent blocks.
 - [x] Construct an API to retrieve the user transactions, given the user address.
