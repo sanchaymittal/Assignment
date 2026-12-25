@@ -3,7 +3,7 @@
 const fs = require('fs');
 
 const Web3 = require('web3')
-const web3 = new Web3('https://kovan.infura.io/v3/6c6f87a10e12438f8fbb7fc7c762b37c')
+const web3 = new Web3('https://kovan.infura.io/v3/' + process.env.INFURA_PROJECT_ID)
 //var worker = new Worker('worker.js');
 // worker.addEventListener('message', function(e) {
 //   console.log(e.data);

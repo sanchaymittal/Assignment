@@ -1,9 +1,8 @@
 const Web3 = require('web3')
-const web3 = new Web3('https://kovan.infura.io/v3/6c6f87a10e12438f8fbb7fc7c762b37c')
+const web3 = new Web3('https://kovan.infura.io/v3/' + process.env.INFURA_PROJECT_ID)
 //const web3 = new  Web3(new Web3.providers.WebsocketProvider("wss://kovan.infura.io/ws"));
 //var worker = new Worker('worker.js');
 var MongoClient = require('mongodb').MongoClient;
-//const url = 'mongodb+srv://root:root@cluster0-km8op.mongodb.net/test?retryWrites=true&w=majority'
 const url = 'var url = "mongodb://localhost:27017/'
 
 MongoClient.connect(url, function (err, db) {

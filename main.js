@@ -1,9 +1,9 @@
 const Web3 = require('web3')
-const web3 = new Web3('https://kovan.infura.io/v3/c80e8facf4bd4b718db243b8dfc1bdec')
+const web3 = new Web3('https://kovan.infura.io/v3/' + process.env.INFURA_PROJECT_ID)
 
 // var admin = require("firebase-admin");
 
-// var serviceAccount = require('./assignment-b4020-firebase-adminsdk-u391t-db556eec8e.json');
+// var serviceAccount = require(require('path').resolve(process.env.FIREBASE_SERVICE_ACCOUNT));
 
 // admin.initializeApp({
 //   credential: admin.credential.cert(serviceAccount),
